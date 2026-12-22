@@ -8,7 +8,7 @@
 -->
 - 🔭 I'm currently working on **Intel platforms, DevOps**
 
-- 🌱 I'm currently learning **ML, Robotics** 
+<!-- - 🌱 I'm currently learning **ML, Robotics**  -->
 <!-- Distributed Systems, Rust** -->
 <!-- 
 - 👨‍💻 All of my projects are available at **[https://test.com](https://test.com)**
